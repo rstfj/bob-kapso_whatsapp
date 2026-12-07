@@ -1,16 +1,8 @@
 <div align="center">
 
-# 🤖 B O B
+<img src="assets/bob-hero.svg" width="100%" alt="BOB — WhatsApp AI Assistant" />
 
-<<<<<<< HEAD
-**Developed by Nader — تطوير نادر**
-**رساله من المطور :سوف يكون هناك تطوير مستمر لي هذه النموذج ايظن بي امكانك تحميله ومن ثم تدريب النموذج على عملك الخاص في واتساب**
-
-=======
-### WhatsApp AI Assistant
->>>>>>> e9f49fe (Redesign BOB README and project presentation)
-
-**Your conversations. Your voice. Your AI assistant.**
+# BOB | WhatsApp AI Assistant
 
 مساعدك الذكي على واتساب — بلهجتك، وبأسلوبك، وتحت تحكمك.
 
@@ -31,21 +23,10 @@
 ## 💬 Meet Bob | تعرّف على بوب
 
 <div align="center">
-
-<table width="560">
-<tr><td colspan="2" align="left"><strong>🟢　 BOB · AI Assistant</strong><br/><sub>　　　 WhatsApp · مساعد ذكي</sub></td></tr>
-<tr><td colspan="2" align="center"><sub>اليوم · TODAY</sub></td></tr>
-<tr><td width="42%"></td><td align="right"><strong>👤 أنت</strong><br/>السلام عليكم، من معي؟<br/><sub>11:30　✓✓</sub></td></tr>
-<tr><td align="right"><strong>🤖 بوب</strong><br/>وعليكم السلام! أنا بوب، المساعد الذكي. كيف أقدر أساعدك؟<br/><sub>11:30</sub></td><td></td></tr>
-<tr><td></td><td align="right"><strong>👤 أنت</strong><br/>أقدر أكلم صاحب الحساب؟<br/><sub>11:31　✓✓</sub></td></tr>
-<tr><td align="right"><strong>🤖 بوب</strong><br/>أكيد، بخلي المجال لصاحب الحساب يرد عليك.<br/><sub>11:31</sub></td><td></td></tr>
-<tr><td colspan="2" align="center"><sub>⏸ توقف الرد الآلي مؤقتاً · Human control</sub></td></tr>
-<tr><td colspan="2" align="right">🎙️　 اكتب رسالة...　 💬</td></tr>
-</table>
-
-<sub>محاكاة توضيحية للمحادثة وليست لقطة حقيقية أو واجهة مراسلة قابلة للتفاعل.</sub>
-
+<img src="assets/bob-chat.svg" width="100%" alt="Illustrative WhatsApp conversation with BOB" />
 </div>
+
+<sub>محاكاة توضيحية وليست لقطة حقيقية أو واجهة تفاعلية.</sub>
 
 ## ✨ تجربة مصممة حول المستخدم
 
@@ -165,6 +146,7 @@ kapso push
 
 ```text
 bob-kapso-whatsapp/
+├── assets/                 # صور واجهة التوثيق
 ├── README.md
 ├── .gitignore
 ├── .env.example

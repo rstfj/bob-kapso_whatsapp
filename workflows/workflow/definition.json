@@ -1,0 +1,181 @@
+{
+  "edges": [
+    {
+      "label": "reply",
+      "source": "decide_1796579751643",
+      "target": "send_text_1796579800509",
+      "type": "default"
+    },
+    {
+      "label": "handoff",
+      "source": "decide_1796579751643",
+      "target": "handoff_1796579790197",
+      "type": "default"
+    },
+    {
+      "label": "silent",
+      "source": "decide_1796579751643",
+      "target": "function_1796595937809",
+      "type": "default"
+    },
+    {
+      "label": "next",
+      "source": "function_1796579736871",
+      "target": "decide_1796579751643",
+      "type": "default"
+    },
+    {
+      "label": "next",
+      "source": "start",
+      "target": "function_1796579736871",
+      "type": "default"
+    }
+  ],
+  "nodes": [
+    {
+      "data": {
+        "config": {
+          "conditions": [
+            {
+              "description": "المساعد يرسل الرد",
+              "id": "7af45a63-5140-4eaa-9c15-d5eaa0d227d7",
+              "label": "reply"
+            },
+            {
+              "description": "تحتاج المحادثة إلى نادر",
+              "id": "069ea929-9d94-4656-94c8-05cae9b8d3b2",
+              "label": "handoff"
+            },
+            {
+              "description": "نادر يرد الآن؛ إنهاء التنفيذ دون إرسال رسالة",
+              "id": "9bda9807-3f28-49a1-81e4-7308f15ba673",
+              "label": "silent"
+            }
+          ],
+          "decision_type": "function",
+          "function_name": "nader-route",
+          "function_slug": "nader-route",
+          "llm_configuration": {
+            "context": {
+              "custom": {
+                "enabled": false,
+                "text": ""
+              },
+              "events": {
+                "enabled": true,
+                "include_types": [],
+                "max_count": null
+              },
+              "history": {
+                "enabled": true,
+                "message_limit": null
+              },
+              "variables": {
+                "enabled": true,
+                "namespaces": [
+                  "vars",
+                  "system",
+                  "context"
+                ],
+                "selected_keys": []
+              }
+            }
+          }
+        },
+        "display_name": "Decision: Function",
+        "node_type": "decide"
+      },
+      "id": "decide_1796579751643",
+      "position": {
+        "x": 200,
+        "y": 420
+      },
+      "type": "flow-node"
+    },
+    {
+      "data": {
+        "config": {
+          "function_name": "nader-personal-reply",
+          "function_slug": "nader-personal-reply",
+          "save_response_to": null
+        },
+        "display_name": "Function: nader-personal-reply",
+        "node_type": "function"
+      },
+      "id": "function_1796579736871",
+      "position": {
+        "x": 40,
+        "y": 260
+      },
+      "type": "flow-node"
+    },
+    {
+      "data": {
+        "config": {
+          "function_name": "bob-silent-end",
+          "function_slug": "bob-silent-end",
+          "save_response_to": null
+        },
+        "display_name": "Function: bob-silent-end",
+        "node_type": "function"
+      },
+      "id": "function_1796595937809",
+      "position": {
+        "x": 640,
+        "y": 420
+      },
+      "type": "flow-node"
+    },
+    {
+      "data": {
+        "config": {
+          "context_data": null,
+          "reason": null
+        },
+        "display_name": "Handoff",
+        "node_type": "handoff"
+      },
+      "id": "handoff_1796579790197",
+      "position": {
+        "x": 480,
+        "y": 180
+      },
+      "type": "flow-node"
+    },
+    {
+      "data": {
+        "config": {
+          "ai_field_config": {},
+          "delay_seconds": 0,
+          "message": "{{vars.reply}}",
+          "phone_number_id": null,
+          "provider_model_id": null,
+          "provider_model_name": null,
+          "to_phone_number": null,
+          "whatsapp_config_id": null
+        },
+        "display_name": "Send Text Message",
+        "node_type": "send_text"
+      },
+      "id": "send_text_1796579800509",
+      "position": {
+        "x": 480,
+        "y": 360
+      },
+      "type": "flow-node"
+    },
+    {
+      "data": {
+        "config": {},
+        "display_name": "Start",
+        "node_type": "start"
+      },
+      "id": "start",
+      "position": {
+        "x": 100,
+        "y": 100
+      },
+      "type": "flow-node"
+    }
+  ]
+}

@@ -1,12 +1,64 @@
-# 🤖 Bob | WhatsApp AI Assistant
+<div align="center">
 
-مساعد واتساب ذكي باللهجة اليمنية، مبني باستخدام **Kapso Workflows · Gemini AI · JavaScript · Cloudflare Workers**.
+# 🤖 B O B
 
+<<<<<<< HEAD
 **Developed by Nader — تطوير نادر**
 **رساله من المطور :سوف يكون هناك تطوير مستمر لي هذه النموذج ايظن بي امكانك تحميله ومن ثم تدريب النموذج على عملك الخاص في واتساب**
 
+=======
+### WhatsApp AI Assistant
+>>>>>>> e9f49fe (Redesign BOB README and project presentation)
 
-[English quick start](#english-quick-start) · [التثبيت والتشغيل](#التثبيت-والتشغيل) · [الأمان والخصوصية](#الأمان-والخصوصية)
+**Your conversations. Your voice. Your AI assistant.**
+
+مساعدك الذكي على واتساب — بلهجتك، وبأسلوبك، وتحت تحكمك.
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_AI-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Kapso](https://img.shields.io/badge/Kapso-172B4D?style=for-the-badge)
+![Cloudflare](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+
+**Designed & developed by Nader**
+
+[استكشف المشروع](#فكرة-المشروع) · [ابدأ التشغيل](#التثبيت-والتشغيل) · [الأمان والخصوصية](#الأمان-والخصوصية) · [English quick start](#english-quick-start)
+
+</div>
+
+---
+
+## 💬 Meet Bob | تعرّف على بوب
+
+<div align="center">
+
+<table width="560">
+<tr><td colspan="2" align="left"><strong>🟢　 BOB · AI Assistant</strong><br/><sub>　　　 WhatsApp · مساعد ذكي</sub></td></tr>
+<tr><td colspan="2" align="center"><sub>اليوم · TODAY</sub></td></tr>
+<tr><td width="42%"></td><td align="right"><strong>👤 أنت</strong><br/>السلام عليكم، من معي؟<br/><sub>11:30　✓✓</sub></td></tr>
+<tr><td align="right"><strong>🤖 بوب</strong><br/>وعليكم السلام! أنا بوب، المساعد الذكي. كيف أقدر أساعدك؟<br/><sub>11:30</sub></td><td></td></tr>
+<tr><td></td><td align="right"><strong>👤 أنت</strong><br/>أقدر أكلم صاحب الحساب؟<br/><sub>11:31　✓✓</sub></td></tr>
+<tr><td align="right"><strong>🤖 بوب</strong><br/>أكيد، بخلي المجال لصاحب الحساب يرد عليك.<br/><sub>11:31</sub></td><td></td></tr>
+<tr><td colspan="2" align="center"><sub>⏸ توقف الرد الآلي مؤقتاً · Human control</sub></td></tr>
+<tr><td colspan="2" align="right">🎙️　 اكتب رسالة...　 💬</td></tr>
+</table>
+
+<sub>محاكاة توضيحية للمحادثة وليست لقطة حقيقية أو واجهة مراسلة قابلة للتفاعل.</sub>
+
+</div>
+
+## ✨ تجربة مصممة حول المستخدم
+
+| 🧠 ذكاء سياقي | 💬 لهجة يمنية | 🛡️ تحكم بشري |
+| :---: | :---: | :---: |
+| سياق مؤقت للمحادثة | ردود عربية طبيعية | توقف مؤقت للرد الآلي |
+| **Gemini AI** | **Arabic-first** | **Human control** |
+
+> **رسالة من المطور — Nader**
+>
+> بوب مشروع أعمل على تطويره وتحسينه باستمرار. يمكنك الاطلاع على الشفرة، وتخصيص تعليمات المساعد وشخصيته بما يناسب احتياجات عملك على واتساب، وفق حقوق الاستخدام التي يحددها صاحب المشروع. هدفي تقديم تجربة محادثة ذكية وقريبة من أسلوب التواصل الحقيقي، مع المحافظة على الخصوصية والتحكم البشري.
+
+---
 
 ## فكرة المشروع
 
@@ -19,6 +71,8 @@
 - توقف مؤقت لمدة 180 ثانية عند اكتشاف الرد اليدوي وفق بيانات الرسائل الواردة من Kapso، أو عند قبول طلب التواصل مع صاحب الحساب.
 - ثلاثة مسارات للمخطط: رد، إنهاء صامت، وتحويل يدوي.
 - فصل مفاتيح API عن الشفرة.
+
+---
 
 ## آلية العمل
 
@@ -33,6 +87,8 @@ flowchart TD
     E -->|handoff| H[Human handoff]
 ```
 
+---
+
 ## متطلبات التشغيل
 
 - حساب ومشروع اختبار في [Kapso](https://kapso.ai/).
@@ -40,6 +96,8 @@ flowchart TD
 - مفتاح Gemini من [Google AI Studio](https://aistudio.google.com/apikey).
 - Node.js 20.19 أو أحدث و npm، وGit اختياري لتنزيل المستودع.
 - مساحة KV في بيئة وظائف Kapso، وإمكانية الوصول إلى نموذج Gemini المحدد في الكود.
+
+---
 
 ## التثبيت والتشغيل
 
@@ -101,6 +159,8 @@ kapso push
 
 افحص سجلات التنفيذ في Kapso إذا لم تصل الردود. تحقق من حالة المخطط والمشغل والرقم وKV وصلاحية مفتاح Gemini والنموذج. لم يُجر اختبار حي لهذه النسخة على حساب Kapso.
 
+---
+
 ## هيكل المشروع
 
 ```text
@@ -118,9 +178,13 @@ bob-kapso-whatsapp/
     └── workflow.yaml
 ```
 
+---
+
 ## تخصيص المساعد
 
 عدّل `intro` و`invite` و`instructions` و`specialty` ونصوص الردود داخل `nader-personal-reply/index.js` لتغيير الشخصية واسم صاحب الحساب. عدّل `pauseSeconds` لتغيير مدة التوقف، ومدة `expirationTtl` وسياسة الاحتفاظ حسب الحاجة. راجع القيم المرتبطة بالتوقف والذاكرة عند تغييرها. أسماء الوظائف ومعرفات العقد الداخلية محفوظة لضمان اتساق المخطط.
+
+---
 
 ## الأمان والخصوصية
 
@@ -130,9 +194,13 @@ bob-kapso-whatsapp/
 - المخطط يحتوي عقدة handoff، لكن مسار الطلب المعتاد في الكود الحالي يرسل تأكيداً ويوقف الرد مؤقتاً، ولا يضمن تحويلاً دائماً أو إشعاراً خارجياً.
 - قد تترتب رسوم أو حدود استخدام على الخدمات وفق خطة الحساب.
 
+---
+
 ## English quick start
 
 Bob is a Yemeni-Arabic WhatsApp assistant using Kapso, Gemini and KV-based conversation context. Download the repository, install Node.js and the Kapso CLI, log in, and link a **separate test project**. Install `@kapso/workflows`, run `kapso build` and `kapso push --dry-run`, review the changes, then push. Configure the `GEMINI_API_KEY` runtime secret and KV, connect your own WhatsApp number, add an inbound trigger and review the send-text node before activating the draft workflow. Live deployment has not been tested. Never commit credentials or private conversation data.
+
+---
 
 ## References
 
@@ -141,6 +209,20 @@ Bob is a Yemeni-Arabic WhatsApp assistant using Kapso, Gemini and KV-based conve
 - [Kapso Functions](https://kapso.com/whatsapp-functions)
 - [Gemini API documentation](https://ai.google.dev/gemini-api/docs)
 
+---
+
 ## License
 
 لم يحدد صاحب المشروع رخصة بعد. إتاحة الشفرة للعرض العام لا تعني تلقائياً منح حقوق إعادة الاستخدام أو التوزيع.
+
+---
+
+<div align="center">
+
+**B O B · Built with care by Nader**
+
+من فكرة بسيطة إلى تجربة محادثة أذكى.
+
+[GitHub Repository](https://github.com/rstfj/bob-kapso_whatsapp) · [Issues](https://github.com/rstfj/bob-kapso_whatsapp/issues)
+
+</div>

@@ -2,10 +2,9 @@ import { START, Workflow } from '@kapso/workflows';
 
 const workflow = new Workflow("workflow", {
   name: "مساعد نادر الشخصي",
-  status: "draft",
+  status: "active",
 });
 
-// Configure your own WhatsApp inbound trigger in Kapso before activation.
 workflow.addNode(START, {
   "position": {
     "x": 100,
@@ -13,22 +12,28 @@ workflow.addNode(START, {
   }
 });
 
+workflow.addTrigger({
+  "active": true,
+  "type": "inbound_message",
+  "phoneNumberId": "YOUR_WHATSAPP_PHONE_NUMBER_ID"
+});
+
 workflow.addNode("decide_1796579751643", {
   "config": {
     "decision_type": "function",
     "conditions": [
       {
-        "id": "7af45a63-5140-4eaa-9c15-d5eaa0d227d7",
+        "id": "d90dcb0d-3a8f-48aa-b29a-a5d6dc07a42e",
         "label": "reply",
         "description": "المساعد يرسل الرد"
       },
       {
-        "id": "069ea929-9d94-4656-94c8-05cae9b8d3b2",
+        "id": "3436194a-69df-451b-9d09-40e50a2cbfd6",
         "label": "handoff",
         "description": "تحتاج المحادثة إلى نادر"
       },
       {
-        "id": "9bda9807-3f28-49a1-81e4-7308f15ba673",
+        "id": "f95a331a-7991-411b-8613-1f2c4cc27534",
         "label": "silent",
         "description": "نادر يرد الآن؛ إنهاء التنفيذ دون إرسال رسالة"
       }
@@ -134,11 +139,13 @@ workflow.addNode("send_text_1796579800509", {
   "type": "raw"
 }, {
   "position": {
-    "x": 480,
-    "y": 360
+    "x": 540,
+    "y": 300
   },
   "displayName": "Send Text Message"
 });
+
+workflow.addEdge(START, "function_1796579736871");
 
 workflow.addEdge("decide_1796579751643", "send_text_1796579800509", {
   "label": "reply"
@@ -153,7 +160,5 @@ workflow.addEdge("decide_1796579751643", "function_1796595937809", {
 });
 
 workflow.addEdge("function_1796579736871", "decide_1796579751643");
-
-workflow.addEdge(START, "function_1796579736871");
 
 export default workflow;

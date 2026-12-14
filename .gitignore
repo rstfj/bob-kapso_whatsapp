@@ -1,22 +1,16 @@
-# Credentials and local configuration
-.env
-.env.*
-!.env.example
-.dev.vars
-.dev.vars.*
+# Kapso local link & remote IDs
 .kapso/
-.wrangler/
-*.pem
-*.key
-*.p12
-*.pfx
-# Dependencies and generated output
+
+# Dependencies & environment secrets
 node_modules/
-dist/
-coverage/
-*.log
-# Local tools
-.vscode/
-.idea/
+.env
+.env.local
+.env.*.local
+
+# OS & editor files
 .DS_Store
 Thumbs.db
+.vscode/
+.idea/
+*.log
+*.zip

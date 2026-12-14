@@ -1,5 +1,8 @@
 definition: definition.json
 name: مساعد نادر الشخصي
 slug: workflow
-status: draft
-triggers: []
+status: active
+triggers:
+  - active: true
+    phoneNumberId: "YOUR_WHATSAPP_PHONE_NUMBER_ID"
+    triggerType: inbound_message

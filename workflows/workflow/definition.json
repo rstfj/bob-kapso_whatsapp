@@ -1,6 +1,12 @@
 {
   "edges": [
     {
+      "label": "next",
+      "source": "start",
+      "target": "function_1796579736871",
+      "type": "default"
+    },
+    {
       "label": "reply",
       "source": "decide_1796579751643",
       "target": "send_text_1796579800509",
@@ -23,32 +29,39 @@
       "source": "function_1796579736871",
       "target": "decide_1796579751643",
       "type": "default"
-    },
-    {
-      "label": "next",
-      "source": "start",
-      "target": "function_1796579736871",
-      "type": "default"
     }
   ],
   "nodes": [
+    {
+      "data": {
+        "config": {},
+        "display_name": "Start",
+        "node_type": "start"
+      },
+      "id": "start",
+      "position": {
+        "x": 100,
+        "y": 100
+      },
+      "type": "flow-node"
+    },
     {
       "data": {
         "config": {
           "conditions": [
             {
               "description": "المساعد يرسل الرد",
-              "id": "7af45a63-5140-4eaa-9c15-d5eaa0d227d7",
+              "id": "d90dcb0d-3a8f-48aa-b29a-a5d6dc07a42e",
               "label": "reply"
             },
             {
               "description": "تحتاج المحادثة إلى نادر",
-              "id": "069ea929-9d94-4656-94c8-05cae9b8d3b2",
+              "id": "3436194a-69df-451b-9d09-40e50a2cbfd6",
               "label": "handoff"
             },
             {
               "description": "نادر يرد الآن؛ إنهاء التنفيذ دون إرسال رسالة",
-              "id": "9bda9807-3f28-49a1-81e4-7308f15ba673",
+              "id": "f95a331a-7991-411b-8613-1f2c4cc27534",
               "label": "silent"
             }
           ],
@@ -159,21 +172,8 @@
       },
       "id": "send_text_1796579800509",
       "position": {
-        "x": 480,
-        "y": 360
-      },
-      "type": "flow-node"
-    },
-    {
-      "data": {
-        "config": {},
-        "display_name": "Start",
-        "node_type": "start"
-      },
-      "id": "start",
-      "position": {
-        "x": 100,
-        "y": 100
+        "x": 540,
+        "y": 300
       },
       "type": "flow-node"
     }

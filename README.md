@@ -6,13 +6,13 @@
 
 مساعدك الذكي على واتساب — بلهجتك، وبأسلوبك، وتحت تحكمك.
 
-[https://img.shields.io/badge/TITAN-V3.3-00C853?style=for-the-badge]
-[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black]
-[https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white]
-[https://img.shields.io/badge/Gemini_AI-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white]
-[https://img.shields.io/badge/Kapso-172B4D?style=for-the-badge]
-[https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white]
-[https://img.shields.io/badge/Telegram_Alerts-26A5E4?style=for-the-badge&logo=telegram&logoColor=white]
+<img src="https://img.shields.io/badge/TITAN-V3.3-00C853?style=for-the-badge" alt="TITAN V3.3" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+<img src="https://img.shields.io/badge/Gemini_AI-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini AI" />
+<img src="https://img.shields.io/badge/Kapso-172B4D?style=for-the-badge" alt="Kapso" />
+<img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
+<img src="https://img.shields.io/badge/Telegram_Alerts-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Alerts" />
 
 **Designed & developed by Nader**
 

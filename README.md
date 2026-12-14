@@ -1,34 +1,34 @@
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-&lt;img src=&quot;assets/bob-hero.svg&quot; width=&quot;100%&quot; alt=&quot;BOB — WhatsApp AI Assistant&quot; /&gt;
+<img src="assets/bob-hero.svg" width="100%" alt="BOB — WhatsApp AI Assistant" />
 
 # BOB | WhatsApp AI Assistant
 
 مساعدك الذكي على واتساب — بلهجتك، وبأسلوبك، وتحت تحكمك.
 
-
-
-
-
-
-
-
+[https://img.shields.io/badge/TITAN-V3.3-00C853?style=for-the-badge]
+[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black]
+[https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white]
+[https://img.shields.io/badge/Gemini_AI-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white]
+[https://img.shields.io/badge/Kapso-172B4D?style=for-the-badge]
+[https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white]
+[https://img.shields.io/badge/Telegram_Alerts-26A5E4?style=for-the-badge&logo=telegram&logoColor=white]
 
 **Designed & developed by Nader**
 
 [استكشف المشروع](#فكرة-المشروع) · [المميزات](#المميزات) · [ابدأ التشغيل](#التثبيت-والتشغيل) · [الأمان والخصوصية](#الأمان-والخصوصية) · [English quick start](#english-quick-start)
 
-&lt;/div&gt;
+</div>
 
 ---
 
 ## 💬 Meet Bob | تعرّف على بوب
 
-&lt;div align=&quot;center&quot;&gt;
-&lt;img src=&quot;assets/bob-chat.svg&quot; width=&quot;100%&quot; alt=&quot;Illustrative WhatsApp conversation with BOB&quot; /&gt;
-&lt;/div&gt;
+<div align="center">
+<img src="assets/bob-chat.svg" width="100%" alt="Illustrative WhatsApp conversation with BOB" />
+</div>
 
-&lt;sub&gt;محاكاة توضيحية وليست لقطة حقيقية أو واجهة تفاعلية.&lt;/sub&gt;
+<sub>محاكاة توضيحية وليست لقطة حقيقية أو واجهة تفاعلية.</sub>
 
 ## ✨ تجربة مصممة حول المستخدم
 
@@ -85,9 +85,9 @@ flowchart TD
 
 ## متطلبات التشغيل
 
-- حساب ومشروع في [Kapso](https://www.google.com/search?q=https%3A%2F%2Fkapso.ai%2F).
+- حساب ومشروع في [Kapso](https://kapso.ai/).
 - رقم واتساب مرتبط (WhatsApp Business Coexistence أو Sandbox للتجربة).
-- مفتاح Gemini من [Google AI Studio](https://www.google.com/search?q=https%3A%2F%2Faistudio.google.com%2Fapikey).
+- مفتاح Gemini من [Google AI Studio](https://aistudio.google.com/apikey).
 - *(اختياري)* بوت تيليجرام عبر `@BotFather` ومعرّف محادثتك (`TELEGRAM_CHAT_ID`) لتفعيل تنبيهات التحويل اليدوي.
 - Node.js 20.19 أو أحدث و`npm`، و`Git` لتنزيل المستودع.
 - مساحة `KV` مفعّلة في بيئة وظائف Kapso.
@@ -212,7 +212,7 @@ Clone the repository, install `@kapso/cli` and `@kapso/workflows`, link your Kap
 - [Kapso CLI & Local Workflows](https://docs.kapso.ai/docs/workflows/build-locally)
 - [Kapso CLI package](https://www.npmjs.com/package/@kapso/cli)
 - [Kapso Functions](https://docs.kapso.ai/docs/functions/overview)
-- [Gemini API documentation](https://www.google.com/search?q=https%3A%2F%2Fai.google.dev%2Fgemini-api%2Fdocs)
+- [Gemini API documentation](https://ai.google.dev/gemini-api/docs)
 
 ---
 
@@ -222,12 +222,12 @@ Clone the repository, install `@kapso/cli` and `@kapso/workflows`, link your Kap
 
 ---
 
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
 **B O B · Built with care by Nader**
 
 من فكرة بسيطة إلى تجربة محادثة أذكى.
 
-[GitHub Repository](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frstfj%2Fbob-kapso_whatsapp) · [Issues](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frstfj%2Fbob-kapso_whatsapp%2Fissues)
+[GitHub Repository](https://github.com/rstfj/bob-kapso_whatsapp) · [Issues](https://github.com/rstfj/bob-kapso_whatsapp/issues)
 
-&lt;/div&gt;
+</div>
